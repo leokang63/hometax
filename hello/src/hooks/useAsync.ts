@@ -1,0 +1,2 @@
+import { useEffect, useState } from 'react';
+export function useAsync<T>(fetcher: () => Promise<T>) { const [data, setData] = useState<T>(); const [loading, setLoading] = useState(true); useEffect(() => { let active = true; setLoading(true); fetcher().then((result) => active && setData(result)).finally(() => active && setLoading(false)); return () => { active = false; }; }, [fetcher]); return { data, loading }; }

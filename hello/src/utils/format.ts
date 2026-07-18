@@ -1,0 +1,2 @@
+export const won = (n: number) => new Intl.NumberFormat('ko-KR', { style: 'currency', currency: 'KRW', maximumFractionDigits: 0 }).format(n);
+export function fakePdf(name: string): void { const blob = new Blob([`TaxMate Demo Certificate\n${name}\nThis is a mock document.`], { type: 'application/pdf' }); const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = `${name}_demo.pdf`; a.click(); URL.revokeObjectURL(url); }

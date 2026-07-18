@@ -1,0 +1,12 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { Toaster } from 'sonner';
+import { AppLayout } from './layouts/AppLayout';
+import { HomePage } from './pages/HomePage';
+import { LoginPage } from './pages/LoginPage';
+import { CertificatesPage, CivilPage, MyPage, PaymentsPage, TaxPage } from './pages/ServicePages';
+import { FaqPage, NoticeDetailPage, NoticesPage, SupportPage } from './pages/InfoPages';
+import { NotFoundPage } from './pages/NotFoundPage';
+import './styles/index.css';
+ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><BrowserRouter><AppLayout><Routes><Route path="/" element={<HomePage/>}/><Route path="/login" element={<LoginPage/>}/><Route path="/mypage" element={<MyPage/>}/><Route path="/civil" element={<CivilPage/>}/><Route path="/tax" element={<TaxPage/>}/><Route path="/payments" element={<PaymentsPage/>}/><Route path="/certificates" element={<CertificatesPage/>}/><Route path="/notices" element={<NoticesPage/>}/><Route path="/notices/:id" element={<NoticeDetailPage/>}/><Route path="/faq" element={<FaqPage/>}/><Route path="/support" element={<SupportPage/>}/><Route path="*" element={<NotFoundPage/>}/></Routes></AppLayout><Toaster richColors position="top-center" /></BrowserRouter></React.StrictMode>);

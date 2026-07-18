@@ -1,0 +1,5 @@
+[
+  {"id":"business","name":"사업자등록증명","description":"사업자 등록 사실을 증명합니다.","issued":"즉시 발급"},
+  {"id":"tax","name":"납세증명서","description":"국세 체납 사실이 없음을 증명합니다.","issued":"즉시 발급"},
+  {"id":"income","name":"소득금액증명","description":"소득 금액을 증명하는 서류입니다.","issued":"즉시 발급"}
+]
